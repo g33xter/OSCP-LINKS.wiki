@@ -29,3 +29,16 @@ https://tehaurum.wordpress.com/2015/03/18/penetration-testing-with-kali-linux-an
 https://www.rcesecurity.com/2013/05/oscp-course-and-exam-review/
 https://www.thesubtlety.com/the-oscp-penetration-testing-with-kali-linux/
 http://nwalsh.me/?p=102
+
+"Watch these videos"
+
+http://software-testing.ru/trainings/schedule?task=3&cid=189
+http://www.youtube.com/user/PentestITLab/videos
+http://www.packtpub.com/web-development/kali-linux-web-app-testingvideo
+http://www.coursetalk.com/providers/udemy/courses/certified-metasploit-framework-professional-module-1
+http://www.cybrary.it/course/advanced-penetration-testing/
+http://www.cybrary.it/course/post-exploitation-hacking/
+http://www.infiniteskills.com/training/advanced-white-hat-hacking-and-penetration-testing.html
+http://www.infiniteskills.com/training/learning-whitehat-hacking-and-penetration-testing.html
+http://www.infiniteskills.com/training/reverse-engineering-and-exploit-development.html
+
