@@ -42,3 +42,26 @@ http://www.infiniteskills.com/training/advanced-white-hat-hacking-and-penetratio
 http://www.infiniteskills.com/training/learning-whitehat-hacking-and-penetration-testing.html
 http://www.infiniteskills.com/training/reverse-engineering-and-exploit-development.html
 
+"Read these books"
+
+http://www.amazon.com/Kali-Linux-Penetration-Testing-Cookbook-ebook/dp/B019OP7JJQ
+http://www.packtpub.com/networking-and-servers/web-penetration-testing-kali-linux-second-edition
+http://www.amazon.com/Web-Penetration-Testing-Kali-Linux/dp/1782163166
+http://www.amazon.com/Penetration-Testing-Hands-On-Introduction-Hacking/dp/1593275641
+http://www.amazon.com/Mastering-Linux-Advanced-Penetration-Testing/dp/1782163123
+http://www.amazon.com/Building-Virtual-Pentesting-Advanced-Penetration/dp/1783284773http://www.amazon.com/Penetration-Testing-shell-Keith-Makan/dp/1849695105
+http://www.amazon.com/Advanced-Penetration-Testing-Highly-Secured-Environments/dp/1849517746
+http://www.amazon.com/Metasploit-The-Penetration-Testers-Guide/dp/159327288X
+http://www.amazon.com/Learning-Nessus-Penetration-Testing-Himanshu/dp/1783550996
+http://www.amazon.com/Rtfm-Red-Team-Field-Manual/dp/1494295504
+http://www.amazon.com/How-Linux-Works-Superuser-Should/dp/1593270356
+http://www.amazon.com/Metasploit-Penetration-Testing-Cookbook-Abhinav/dp/1849517428
+http://www.amazon.com/Penetration-Testing-Raspberry-Joseph-Muniz/dp/1784396435
+http://www.amazon.com/Hacking-Ethical-Hackers-Handbook-Edition/dp/0071742557
+http://www.amazon.com/Black-Hat-Python-Programming-Pentesters/dp/1593275900
+
+
+
+
+
+
